@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+
+    background:#0f172a;
+    background-image:
+    linear-gradient(135deg,#0f172a 0%,#111827 50%,#1e293b 100%);
+}
+
+/* MAIN BOX */
+.container{
+    width:100%;
+    max-width:750px;
+
+    background:#111827;
+
+    padding:45px;
+
+    border-radius:25px;
+
+    border:2px solid #00d9ff;
+
+    box-shadow:
+    0 0 25px rgba(0,217,255,0.25);
+
+    color:white;
+}
+
+/* TITLE */
+h1{
+    text-align:center;
+    margin-bottom:35px;
+
+    font-size:40px;
+    font-weight:bold;
+
+    color:#00d9ff;
+
+    text-transform:uppercase;
+    letter-spacing:2px;
+}
+
+/* FORM */
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* INPUTS */
+input,
+select{
+    padding:16px;
+
+    background:#1e293b;
+
+    border:2px solid transparent;
+
+    border-radius:14px;
+
+    color:white;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+/* INPUT FOCUS */
+input:focus,
+select:focus{
+    outline:none;
+
+    border-color:#00d9ff;
+
+    box-shadow:
+    0 0 12px rgba(0,217,255,0.5);
+
+    transform:scale(1.01);
+}
+
+/* PLACEHOLDER */
+input::placeholder{
+    color:#cbd5e1;
+}
+
+/* SELECT OPTIONS */
+select option{
+    background:white;
+    color:black;
+}
+
+/* BUTTON */
+button{
+    padding:16px;
+
+    border:none;
+
+    border-radius:14px;
+
+    background:linear-gradient(90deg,#00d9ff,#0066ff);
+
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* BUTTON HOVER */
+button:hover{
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 18px rgba(0,217,255,0.5);
+}
+
+/* RESULT CARD */
+.card{
+    background:#1e293b;
+
+    border-left:6px solid #00d9ff;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    margin-bottom:20px;
+
+    transition:0.3s;
+}
+
+/* CARD HOVER */
+.card:hover{
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 20px rgba(0,217,255,0.25);
+}
+
+/* CARD TITLE */
+.card h2{
+    margin-bottom:15px;
+
+    color:#00d9ff;
+
+    font-size:24px;
+}
+
+/* CARD TEXT */
+.card p{
+    line-height:1.8;
+
+    color:#e2e8f0;
+
+    font-size:16px;
+}
+
+/* BACK BUTTON */
+.back-btn{
+    width:100%;
+    margin-top:10px;
+}
+
+/* MOBILE */
+@media(max-width:768px){
+
+    .container{
+        padding:25px;
+    }
+
+    h1{
+        font-size:28px;
+    }
+}
